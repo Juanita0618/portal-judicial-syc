@@ -2,7 +2,7 @@
 
 Portal web para que una firma de abogados registre sus procesos judiciales, detecte actuaciones nuevas, controle los términos en días hábiles y prepare mensajes a sus clientes con aprobación del abogado.
 
-**🔗 Demo en línea:** https://TU-USUARIO.github.io/portal-judicial-syc/
+**🔗 Demo en línea:** https://juanita0618.github.io/portal-judicial-syc/
 
 | Cuenta de prueba | Correo | Contraseña |
 |---|---|---|
@@ -19,7 +19,12 @@ Empezó como proyecto de curso de **Ingeniería de Software II (Universidad Ices
 
 Después implementé el SRS como una aplicación web funcional, con apoyo de IA (Claude) para escribir el código.
 
-> ✏️ *Escribe aquí tu rol en el equipo y qué partes del SRS o del prototipo hiciste tú.*
+**Mi rol en el equipo:**
+- Participé en el diseño del prototipo y en sus ajustes después de las revisiones.
+- Apoyé la definición de los requerimientos del sistema.
+- Escribí las historias de usuario HU-05 a HU-08 (importación de procesos desde Excel, monitoreo de actuaciones, detalle del proceso y documentos judiciales).
+- Participé en los diagramas de casos de uso.
+- Estuve a cargo del módulo de alertas y términos procesales: los avisos al abogado, el cálculo de vencimientos en días hábiles y los recordatorios, que en esta versión funcionan de verdad.
 
 ## Qué hace
 
