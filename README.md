@@ -15,9 +15,9 @@ La pantalla de inicio tiene botones que llenan estos datos.
 
 ## Origen del proyecto
 
-Empezó como proyecto de curso de **Ingeniería de Software II (Universidad Icesi, 2026-2, Grupo 2)**. En equipo levantamos los requisitos con el cliente y produjimos el SRS (27 requisitos funcionales y 16 no funcionales), el análisis PESTLE, las historias de usuario, los casos de uso, 235 casos de prueba funcionales y un prototipo navegable de 11 pantallas.
+Empezó como proyecto de curso de **Ingeniería de Software II (Universidad Icesi, 2026-2)**. Levantamos los requisitos con el cliente y produjimos el SRS (27 requisitos funcionales y 16 no funcionales), el análisis PESTLE, las historias de usuario, los casos de uso, 235 casos de prueba funcionales y un prototipo navegable de 11 pantallas, además de una automatización para un agente de chat virtual en el portal.
 
-Después implementé el SRS como una aplicación web funcional, con apoyo de IA (Claude) para escribir el código.
+Después implementé el SRS como una aplicación web funcional, con apoyo de IA para escribir el código.
 
 **Mi rol en el equipo:**
 - Participé en el diseño del prototipo y en sus ajustes después de las revisiones.
